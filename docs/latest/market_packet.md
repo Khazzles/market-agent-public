@@ -1,4 +1,4 @@
-# Market Packet — 2026-12-25T09:48:47.746753+08:00
+# Market Packet — 2026-12-26T09:45:35.092454+08:00
 
 ## Manifest
 
@@ -24,14 +24,14 @@ No missing ticker metrics detected in this run.
 
 | Ticker | As Of | Close | 1D % | 5D % | 21D % | vs SMA50 % | vs SMA200 % | RSI14 | ATR14 % | RS vs SPY 21D | RS vs QQQ 21D | Regime |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SPY | 2026-12-23 | 734.44 | 0.79 | 5.50 | 1.68 | -0.64 | -0.31 | 54.34 | 1.62 | 0.00 | -2.35 | BELOW_50_AND_200 |
-| QQQ | 2026-12-23 | 677.26 | 1.21 | 6.00 | 4.03 | 0.51 | -1.59 | 55.50 | 2.33 | 2.35 | 0.00 | MIXED |
-| META | 2026-12-23 | 730.22 | -0.25 | 7.72 | 22.19 | 12.53 | 16.05 | 67.46 | 3.18 | 20.51 | 18.16 | ABOVE_50_AND_200 |
-| AMZN | 2026-12-23 | 273.24 | 0.15 | 9.17 | 6.99 | 6.20 | 9.04 | 63.03 | 2.63 | 5.31 | 2.96 | ABOVE_50_AND_200 |
-| MU | 2026-12-23 | 771.03 | -0.37 | -3.84 | 8.95 | -1.06 | -4.61 | 51.11 | 7.33 | 7.27 | 4.92 | BELOW_50_AND_200 |
-| ORCL | 2026-12-23 | 117.82 | -0.20 | 4.80 | 3.64 | 0.65 | -20.53 | 56.10 | 5.28 | 1.96 | -0.39 | MIXED |
-| SOFI | 2026-12-23 | 13.30 | 2.50 | 11.06 | 1.64 | -7.37 | -19.09 | 48.90 | 4.40 | -0.04 | -2.39 | BELOW_50_AND_200 |
-| IAU | 2026-12-23 | 67.94 | 0.47 | -1.15 | -0.54 | -6.02 | -15.29 | 41.38 | 1.94 | -2.22 | -4.57 | BELOW_50_AND_200 |
+| SPY | 2026-12-24 | 740.23 | 0.79 | 2.93 | 2.98 | 0.22 | 0.43 | 56.78 | 1.60 | 0.00 | -3.71 | ABOVE_50_AND_200 |
+| QQQ | 2026-12-24 | 680.84 | 0.53 | 2.02 | 6.70 | 1.19 | -1.12 | 56.59 | 2.32 | 3.71 | 0.00 | MIXED |
+| META | 2026-12-24 | 736.89 | 0.91 | 4.70 | 24.93 | 13.56 | 17.03 | 68.64 | 3.15 | 21.95 | 18.24 | ABOVE_50_AND_200 |
+| AMZN | 2026-12-24 | 274.21 | 0.35 | 5.70 | 8.69 | 6.41 | 9.30 | 63.69 | 2.63 | 5.70 | 1.99 | ABOVE_50_AND_200 |
+| MU | 2026-12-24 | 760.19 | -1.41 | -11.59 | 20.71 | -2.07 | -6.15 | 49.93 | 7.43 | 17.72 | 14.01 | BELOW_50_AND_200 |
+| ORCL | 2026-12-24 | 120.04 | 1.88 | 0.03 | 9.63 | 2.73 | -18.91 | 58.15 | 5.19 | 6.64 | 2.93 | MIXED |
+| SOFI | 2026-12-24 | 13.36 | 0.41 | 5.95 | 3.89 | -6.87 | -18.63 | 49.52 | 4.38 | 0.90 | -2.81 | BELOW_50_AND_200 |
+| IAU | 2026-12-24 | 68.17 | 0.34 | -2.01 | 2.16 | -5.47 | -14.85 | 42.48 | 1.93 | -0.83 | -4.54 | BELOW_50_AND_200 |
 
 
 ## Macro Proxy Evidence
@@ -49,42 +49,42 @@ No missing ticker metrics detected in this run.
 
 | Group | Avg 1D % | Members |
 | --- | --- | --- |
-| energy | -1.21 | XLE, XOP, USO |
-| semis_ai | 1.78 | SMH, SOXX |
-| high_beta | 1.90 | IWM, ARKK, HIBL |
-| rates | -0.70 | TLT, TBF, TBT |
-| dollar | 0.24 | UUP |
-| equity_hedges | -3.16 | SH, PSQ, SQQQ |
-| housing_rates | 0.61 | XHB, ITB |
-| defensives | 0.53 | XLP, XLU |
+| energy | 0.21 | XLE, XOP, USO |
+| semis_ai | -0.81 | SMH, SOXX |
+| high_beta | 0.58 | IWM, ARKK, HIBL |
+| rates | 0.14 | TLT, TBF, TBT |
+| dollar | -0.24 | UUP |
+| equity_hedges | -0.82 | SH, PSQ, SQQQ |
+| housing_rates | 0.38 | XHB, ITB |
+| defensives | 0.75 | XLP, XLU |
 
 
 ## Top Adjacent Daily Winners
 
 | Ticker | Group | 1D % | 21D % | vs SMA50 % | Regime |
 | --- | --- | --- | --- | --- | --- |
-| HIBL | high_beta | 3.89 | 2.77 | -13.32 | BELOW_50_AND_200 |
-| SOXX | semis_ai | 1.79 | 2.08 | -2.71 | BELOW_50_AND_200 |
-| SMH | semis_ai | 1.76 | -1.85 | -5.77 | BELOW_50_AND_200 |
-| ARKK | high_beta | 1.36 | 10.64 | 1.24 | MIXED |
-| XHB | housing_rates | 0.70 | -4.25 | -4.37 | BELOW_50_AND_200 |
-| XLU | defensives | 0.60 | 0.07 | 0.53 | MIXED |
-| ITB | housing_rates | 0.53 | -9.75 | -8.09 | BELOW_50_AND_200 |
-| XLP | defensives | 0.47 | -2.22 | -1.61 | BELOW_50_ABOVE_200 |
+| XLE | energy | 0.88 | 2.70 | -2.11 | BELOW_50_ABOVE_200 |
+| XOP | energy | 0.81 | -0.81 | -7.12 | BELOW_50_AND_200 |
+| XLU | defensives | 0.78 | 0.67 | 1.22 | MIXED |
+| XLP | defensives | 0.72 | -3.12 | -0.97 | BELOW_50_ABOVE_200 |
+| HIBL | high_beta | 0.67 | 19.65 | -11.81 | BELOW_50_AND_200 |
+| ARKK | high_beta | 0.60 | 14.44 | 2.04 | MIXED |
+| TBT | rates | 0.54 | 2.37 | 1.10 | ABOVE_50_AND_200 |
+| IWM | high_beta | 0.49 | 0.35 | -1.57 | BELOW_50_AND_200 |
 
 
 ## Top Adjacent Daily Losers
 
 | Ticker | Group | 1D % | 21D % | vs SMA50 % | Regime |
 | --- | --- | --- | --- | --- | --- |
-| SQQQ | equity_hedges | -5.22 | -15.89 | -10.59 | BELOW_50_AND_200 |
-| USO | energy | -3.59 | 3.08 | -5.77 | BELOW_50_ABOVE_200 |
-| PSQ | equity_hedges | -2.51 | -5.51 | -2.80 | BELOW_50_AND_200 |
-| SH | equity_hedges | -1.74 | -2.63 | -0.63 | BELOW_50_AND_200 |
-| TBT | rates | -1.14 | 2.25 | 0.47 | ABOVE_50_AND_200 |
-| TBF | rates | -0.96 | 0.82 | -0.20 | BELOW_50_ABOVE_200 |
-| XOP | energy | -0.17 | -1.02 | -8.21 | BELOW_50_AND_200 |
-| TLT | rates | 0.01 | -2.20 | -1.18 | BELOW_50_AND_200 |
+| SQQQ | equity_hedges | -1.42 | -21.72 | -11.95 | BELOW_50_AND_200 |
+| USO | energy | -1.05 | 0.44 | -6.54 | BELOW_50_ABOVE_200 |
+| SOXX | semis_ai | -0.96 | 10.22 | -3.23 | BELOW_50_AND_200 |
+| SMH | semis_ai | -0.67 | 5.13 | -5.94 | BELOW_50_AND_200 |
+| SH | equity_hedges | -0.63 | -3.74 | -1.31 | BELOW_50_AND_200 |
+| PSQ | equity_hedges | -0.42 | -7.69 | -3.28 | BELOW_50_AND_200 |
+| TLT | rates | -0.28 | -2.23 | -1.48 | BELOW_50_AND_200 |
+| UUP | dollar | -0.24 | 0.17 | 0.51 | ABOVE_50_AND_200 |
 
 
 ## Downstream Manager Prompt
